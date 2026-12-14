@@ -223,3 +223,17 @@ Najczęstszy powód porażki w sprzedaży to nie brak metody, a porzucanie metod
     ]
   });
 })();
+
+/* --- figury merytoryczne dopięte do modułów --- */
+(function () {
+  var A = window.ACADEMY;
+  var MAP = {
+    '10': ['img/alg-triada.svg', 'Stan, historia, strategia.'],
+    '11': ['img/alg-ledoux.svg', 'Droga szybka i wolna w mózgu.'],
+    '13': ['img/alg-lejek.svg', 'Lejek: cztery stosunki, cztery diagnozy.'],
+  };
+  A.parts.forEach(function (p) { p.modules.forEach(function (m) {
+    var e = MAP[m.n]; if (!e) return;
+    m.blocks = (m.blocks || []).concat([{ t: 'img', src: e[0], alt: e[1], cap: e[1] }]);
+  }); });
+})();
