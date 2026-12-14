@@ -21,3 +21,13 @@ window.SLIDES = {
     { k: 'Zamknięcie', t: 'Nudny algorytm', quote: 'Standard, aktywność, pomiar, jedna korekta na tydzień. Nudny — i dlatego działa.', n: 'Zamknięcie: jeśli system wymaga heroizmu, to nie jest system, a postanowienie.' }
   ]
 };
+
+/* --- grafiki (dopięte automatycznie) --- */
+window.SLIDES.slides[0].img = 'img/cover.png';
+window.SLIDES.slides[0].big = true;
+window.SLIDES.slides[4].fig = 'img/alg-triada.svg';
+window.SLIDES.slides[4].cap = 'Stan, historia, strategia — i kolejność zmiany, odwrotna niż intuicja.';
+window.SLIDES.slides[8].fig = 'img/alg-ledoux.svg';
+window.SLIDES.slides[8].cap = 'Droga szybka i wolna: pierwsza reakcja to odruch, nie decyzja.';
+window.SLIDES.slides[12].fig = 'img/alg-lejek.svg';
+window.SLIDES.slides[12].cap = 'Cztery stosunki w lejku — każdy wskazuje inny element procesu.';
