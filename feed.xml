@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Akademia Algorytmu Sukcesu</title>
+    <link>https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/</link>
+    <language>pl</language>
+    <description>Wersja audio akademii: Akademia Algorytmu Sukcesu. Lektor AI.</description>
+    <itunes:author>Akademie szkoleniowe</itunes:author>
+    <itunes:summary>Cały materiał akademii czytany przez lektora AI, moduł po module.</itunes:summary>
+    <itunes:image href="https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/img/cover.png"/>
+    <image><url>https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/img/cover.png</url><title>Akademia Algorytmu Sukcesu</title><link>https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/</link></image>
+    <itunes:category text="Business"/>
+    <itunes:explicit>false</itunes:explicit>
+    <lastBuildDate>Tue, 15 Dec 2026 12:35:21 +0000</lastBuildDate>
+    <item>
+      <title>01 · Sprzedaż to proces liczbowy</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/01-sprzedaz-to-proces-liczbowy.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/01-sprzedaz-to-proces-liczbowy.mp3" length="909851" type="audio/mpeg"/>
+      <itunes:duration>1:54</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 01 akademii Akademia Algorytmu Sukcesu, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>02 · Lejek: etapy i konwersje</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/02-lejek-etapy-i-konwersje.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/02-lejek-etapy-i-konwersje.mp3" length="1127191" type="audio/mpeg"/>
+      <itunes:duration>2:21</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 02 akademii Akademia Algorytmu Sukcesu, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>03 · Prawo wielkich liczb w praktyce</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/03-prawo-wielkich-liczb-w-praktyce.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/03-prawo-wielkich-liczb-w-praktyce.mp3" length="871646" type="audio/mpeg"/>
+      <itunes:duration>1:49</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 03 akademii Akademia Algorytmu Sukcesu, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>04 · Kalkulacja odwrotna</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/04-kalkulacja-odwrotna.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/04-kalkulacja-odwrotna.mp3" length="1020626" type="audio/mpeg"/>
+      <itunes:duration>2:08</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 04 akademii Akademia Algorytmu Sukcesu, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>05 · KPI: wyprzedzające i opóźnione</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/05-kpi-wyprzedzajace-i-opoznione.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/05-kpi-wyprzedzajace-i-opoznione.mp3" length="940000" type="audio/mpeg"/>
+      <itunes:duration>1:58</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 05 akademii Akademia Algorytmu Sukcesu, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>06 · Dane, które kłamią</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/06-dane-ktore-kamia.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/06-dane-ktore-kamia.mp3" length="1017748" type="audio/mpeg"/>
+      <itunes:duration>2:07</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 06 akademii Akademia Algorytmu Sukcesu, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>07 · Testowanie i iteracja</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/07-testowanie-i-iteracja.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/07-testowanie-i-iteracja.mp3" length="860500" type="audio/mpeg"/>
+      <itunes:duration>1:48</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 07 akademii Akademia Algorytmu Sukcesu, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>08 · Plan 90 dni z liczbami</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/08-plan-90-dni-z-liczbami.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/08-plan-90-dni-z-liczbami.mp3" length="877589" type="audio/mpeg"/>
+      <itunes:duration>1:50</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 08 akademii Akademia Algorytmu Sukcesu, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>09 · Tony Robbins: Obudź w sobie olbrzyma</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/09-tony-robbins-obudz-w-sobie-olbrzyma.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/09-tony-robbins-obudz-w-sobie-olbrzyma.mp3" length="1420772" type="audio/mpeg"/>
+      <itunes:duration>2:58</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 09 akademii Akademia Algorytmu Sukcesu, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>10 · Stan, historia, strategia</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/10-stan-historia-strategia.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/10-stan-historia-strategia.mp3" length="1340888" type="audio/mpeg"/>
+      <itunes:duration>2:48</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 10 akademii Akademia Algorytmu Sukcesu, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>11 · Joseph LeDoux: dwa obwody strachu</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/11-joseph-ledoux-dwa-obwody-strachu.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/11-joseph-ledoux-dwa-obwody-strachu.mp3" length="1553056" type="audio/mpeg"/>
+      <itunes:duration>3:14</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 11 akademii Akademia Algorytmu Sukcesu, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>12 · Protokół odporności: telefon bez lęku</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/12-protoko-odpornosci-telefon-bez-leku.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/12-protoko-odpornosci-telefon-bez-leku.mp3" length="1461672" type="audio/mpeg"/>
+      <itunes:duration>3:03</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 12 akademii Akademia Algorytmu Sukcesu, czyta lektor AI.</description>
+    </item>
+    <item>
+      <title>13 · Algorytm osobisty: cel, aktywność, korekta</title>
+      <guid isPermaLink="true">https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/13-algorytm-osobisty-cel-aktywnosc-korekta.mp3</guid>
+      <enclosure url="https://tomkrawczyk.github.io/akademia-algorytmu-sukcesu/dist/audio/13-algorytm-osobisty-cel-aktywnosc-korekta.mp3" length="1325355" type="audio/mpeg"/>
+      <itunes:duration>2:46</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 12:35:21 +0000</pubDate>
+      <description>Moduł 13 akademii Akademia Algorytmu Sukcesu, czyta lektor AI.</description>
+    </item>
+  </channel>
+</rss>

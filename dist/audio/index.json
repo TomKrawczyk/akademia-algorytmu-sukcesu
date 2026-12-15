@@ -1,0 +1,106 @@
+[
+ {
+  "n": "01",
+  "title": "Sprzedaż to proces liczbowy",
+  "file": "01-sprzedaz-to-proces-liczbowy.mp3",
+  "dur": 113.7,
+  "words": 220,
+  "chunks": 2
+ },
+ {
+  "n": "02",
+  "title": "Lejek: etapy i konwersje",
+  "file": "02-lejek-etapy-i-konwersje.mp3",
+  "dur": 140.9,
+  "words": 256,
+  "chunks": 2
+ },
+ {
+  "n": "03",
+  "title": "Prawo wielkich liczb w praktyce",
+  "file": "03-prawo-wielkich-liczb-w-praktyce.mp3",
+  "dur": 108.9,
+  "words": 232,
+  "chunks": 2
+ },
+ {
+  "n": "04",
+  "title": "Kalkulacja odwrotna",
+  "file": "04-kalkulacja-odwrotna.mp3",
+  "dur": 127.5,
+  "words": 244,
+  "chunks": 2
+ },
+ {
+  "n": "05",
+  "title": "KPI: wyprzedzające i opóźnione",
+  "file": "05-kpi-wyprzedzajace-i-opoznione.mp3",
+  "dur": 117.5,
+  "words": 230,
+  "chunks": 2
+ },
+ {
+  "n": "06",
+  "title": "Dane, które kłamią",
+  "file": "06-dane-ktore-kamia.mp3",
+  "dur": 127.2,
+  "words": 262,
+  "chunks": 2
+ },
+ {
+  "n": "07",
+  "title": "Testowanie i iteracja",
+  "file": "07-testowanie-i-iteracja.mp3",
+  "dur": 107.5,
+  "words": 212,
+  "chunks": 2
+ },
+ {
+  "n": "08",
+  "title": "Plan 90 dni z liczbami",
+  "file": "08-plan-90-dni-z-liczbami.mp3",
+  "dur": 109.7,
+  "words": 215,
+  "chunks": 2
+ },
+ {
+  "n": "09",
+  "title": "Tony Robbins: Obudź w sobie olbrzyma",
+  "file": "09-tony-robbins-obudz-w-sobie-olbrzyma.mp3",
+  "dur": 177.6,
+  "words": 358,
+  "chunks": 3
+ },
+ {
+  "n": "10",
+  "title": "Stan, historia, strategia",
+  "file": "10-stan-historia-strategia.mp3",
+  "dur": 167.6,
+  "words": 322,
+  "chunks": 2
+ },
+ {
+  "n": "11",
+  "title": "Joseph LeDoux: dwa obwody strachu",
+  "file": "11-joseph-ledoux-dwa-obwody-strachu.mp3",
+  "dur": 194.1,
+  "words": 376,
+  "chunks": 3
+ },
+ {
+  "n": "12",
+  "title": "Protokół odporności: telefon bez lęku",
+  "file": "12-protoko-odpornosci-telefon-bez-leku.mp3",
+  "dur": 182.7,
+  "words": 339,
+  "chunks": 3
+ },
+ {
+  "n": "13",
+  "title": "Algorytm osobisty: cel, aktywność, korekta",
+  "file": "13-algorytm-osobisty-cel-aktywnosc-korekta.mp3",
+  "dur": 165.6,
+  "words": 336,
+  "chunks": 2
+ }
+]
